@@ -1,122 +1,137 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+
+import {
+  GraduationCap,
+  Library,
+  Bot,
+  BriefcaseBusiness,
+  ArrowUpRight,
+  Sparkles,
+  BookOpen,
+  Target,
+  Users,
+} from 'lucide-react';
+
+import Sidebar from './components/Sidebar';
+import Header from './components/Header';
+import FeatureCard from './components/FeatureCard';
+import Roadmap from './components/Roadmap';
+
+import './App.css';
+
+const features = [
+  {
+    icon: GraduationCap,
+    title: 'Academic Hub',
+    description: 'Stay organised with assignments, deadlines and your academic activities.',
+    color: 'purple',
+    tag: 'PHASE 2',
+  },
+  {
+    icon: Library,
+    title: 'Digital Library',
+    description: 'Discover books, notes, study materials and useful academic resources.',
+    color: 'blue',
+    tag: 'PHASE 2',
+  },
+  {
+    icon: Bot,
+    title: 'AI Study Buddy',
+    description: 'Understand concepts, summarise PDFs and generate practice questions.',
+    color: 'green',
+    tag: 'PHASE 3',
+  },
+  {
+    icon: BriefcaseBusiness,
+    title: 'Career Studio',
+    description: 'Build your resume, practise aptitude and prepare for interviews.',
+    color: 'orange',
+    tag: 'PHASE 4',
+  },
+];
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <div className="app-container">
+      <Sidebar />
 
-      <div className="ticks"></div>
+      <main className="main-content">
+        <Header />
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+        <section className="welcome-section">
+          <div>
+            <span className="eyebrow">YOUR PERSONAL STUDENT SPACE</span>
+            <h1>Everything you need to <span>grow.</span></h1>
+            <p>
+              Manage your academics, learn smarter and prepare for your
+              future — all from one platform.
+            </p>
+          </div>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+          <div className="welcome-art">
+            <div className="art-circle">
+              <GraduationCap size={55} strokeWidth={1.4} />
+              <Sparkles className="art-sparkle" size={23} />
+            </div>
+          </div>
+        </section>
+
+        <section className="stats-grid">
+          <div className="stat-card">
+            <div className="stat-icon purple"><BookOpen size={20} /></div>
+            <div>
+              <span>Learning resources</span>
+              <h2>One library</h2>
+              <small>All your study materials together</small>
+            </div>
+          </div>
+
+          <div className="stat-card">
+            <div className="stat-icon green"><Target size={20} /></div>
+            <div>
+              <span>Personal development</span>
+              <h2>One goal</h2>
+              <small>Learn, practise and improve</small>
+            </div>
+          </div>
+
+          <div className="stat-card">
+            <div className="stat-icon orange"><Users size={20} /></div>
+            <div>
+              <span>Student experience</span>
+              <h2>All in one</h2>
+              <small>Academic life meets career growth</small>
+            </div>
+          </div>
+        </section>
+
+        <section className="features-section">
+          <div className="section-heading">
+            <div>
+              <span className="eyebrow">EXPLORE THE ECOSYSTEM</span>
+              <h2>One platform. Multiple possibilities.</h2>
+              <p>Everything a college student needs to move forward.</p>
+            </div>
+            <button className="text-button">
+              View all <ArrowUpRight size={16} />
+            </button>
+          </div>
+
+          <div className="features-grid">
+            {features.map((feature) => (
+              <FeatureCard key={feature.title} {...feature} />
+            ))}
+          </div>
+        </section>
+
+        <Roadmap />
+
+        <footer className="dashboard-footer">
+          <span>© 2026 Campus-Buddy</span>
+          <span>Built for students, designed for growth.</span>
+        </footer>
+      </main>
+    </div>
+  );
 }
 
-export default App
+export default App;
