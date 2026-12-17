@@ -16,6 +16,7 @@ import Library from './pages/Library';
 import StudyBuddy from './pages/StudyBuddy';
 import ProtectedRoute from './components/ProtectedRoute';
 import Landing from './pages/Landing';
+import CareerStudio from './pages/CareerStudio';
 
 function App() {
   return (
@@ -31,7 +32,7 @@ function App() {
       <Route path="/academic" element={<ProtectedRoute><AcademicHub /></ProtectedRoute>} />
       <Route path="/library" element={<ProtectedRoute><Library /></ProtectedRoute>} />
       <Route path="/study-buddy" element={<ProtectedRoute><StudyBuddy /></ProtectedRoute>} />
-
+      <Route path="/career" element={<CareerStudio />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );
