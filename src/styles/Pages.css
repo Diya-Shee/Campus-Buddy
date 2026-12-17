@@ -1,0 +1,88 @@
+/* GLOBAL PAGE STYLES */
+.landing-page,.auth-page,.student-page { min-height:100vh; background:#faf9fd; color:#29263d; font-family:inherit; }
+.landing-page a,.student-page a { text-decoration:none; }
+.landing-nav { height:82px; padding:0 8%; display:flex; justify-content:space-between; align-items:center; background:#fff; border-bottom:1px solid #eeedf3; }
+.landing-nav h2,.student-header h2 { display:flex; align-items:center; gap:10px; color:#7957d5; font-size:23px; }
+.landing-nav h2 svg,.student-header h2 svg { width:28px; height:28px; }
+.landing-nav div { display:flex; align-items:center; gap:25px; }
+.landing-nav a { color:#625d73; font-size:13px; font-weight:600; }
+.landing-nav .nav-cta,.hero-cta { background:#7957d5; color:white; padding:12px 22px; border-radius:9px; }
+.landing-hero { min-height:470px; padding:95px 20px 75px; text-align:center; background:linear-gradient(120deg,#f0ebff,#faf8ff,#f2edff); }
+.eyebrow { color:#7957d5; font-size:10px; font-weight:700; letter-spacing:1.5px; }
+.landing-hero h1 { margin:22px 0 15px; font-size:clamp(38px,6vw,65px); line-height:1.12; letter-spacing:-2px; }
+.landing-hero h1 span,.auth-card h1 span { color:#7957d5; }
+.landing-hero p { max-width:530px; margin:0 auto 30px; color:#89869b; font-size:15px; line-height:1.8; }
+.hero-cta { display:inline-flex; align-items:center; gap:10px; font-size:13px; font-weight:600; }
+.landing-note { margin-top:25px; color:#89869b; font-size:11px; }
+.landing-features { padding:65px 8%; text-align:center; }
+.landing-features h2 { font-size:25px; margin-bottom:30px; }
+.landing-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+.landing-grid article { padding:28px 17px; background:white; border:1px solid #eeedf3; border-radius:14px; }
+.landing-grid article svg { color:#7957d5; width:27px; height:27px; }
+.landing-grid h3 { margin:15px 0 8px; font-size:14px; }
+.landing-grid p { color:#89869b; font-size:11px; line-height:1.7; }
+.landing-page footer { padding:22px; text-align:center; color:#89869b; font-size:11px; border-top:1px solid #eeedf3; }
+/* AUTH PAGES */
+.auth-page { display:grid; place-items:center; padding:30px 15px; background:linear-gradient(135deg,#f0ebff,#faf9fd,#f4f0ff); }
+.auth-card { width:100%; max-width:430px; padding:38px; background:white; border:1px solid #eeedf3; border-radius:18px; box-shadow:0 15px 45px rgba(55,35,100,.07); display:flex; flex-direction:column; gap:15px; }
+.auth-card h1 { margin:0; font-size:27px; letter-spacing:-1px; }
+.auth-card p { color:#89869b; font-size:12px; line-height:1.6; }
+.auth-card input { width:100%; padding:13px 14px; border:1px solid #e8e5ef; border-radius:9px; outline:none; font:inherit; font-size:12px; background:#fff; }
+.auth-card input:focus { border-color:#7957d5; box-shadow:0 0 0 3px #7957d51a; }
+.auth-card button { padding:13px; border:0; border-radius:9px; background:#7957d5; color:white; font-size:13px; font-weight:600; cursor:pointer; }
+.auth-card button:hover,.hero-cta:hover,.landing-nav .nav-cta:hover { background:#6442c0; }
+.auth-card a { color:#7957d5; font-size:12px; font-weight:600; }
+/* STUDENT WORKSPACE */
+.student-header { height:75px; padding:0 6%; display:flex; align-items:center; justify-content:space-between; background:white; border-bottom:1px solid #eeedf3; }
+.student-header h2 { font-size:21px; }
+.student-header div { display:flex; align-items:center; gap:20px; }
+.student-header a,.student-header button { display:flex; align-items:center; gap:7px; color:#7957d5; background:transparent; border:0; font-size:12px; font-weight:600; cursor:pointer; }
+.student-main { max-width:1150px; margin:auto; padding:45px 30px; }
+.student-welcome { padding:32px; border:1px solid #eee8ff; border-radius:17px; background:linear-gradient(110deg,#f1edff,#faf8ff); }
+.student-welcome h1 { margin:13px 0 9px; font-size:clamp(24px,4vw,34px); letter-spacing:-1px; }
+.student-welcome p,.student-main > p { color:#89869b; font-size:13px; line-height:1.7; }
+.student-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:17px; margin:22px 0 38px; }
+.student-stats article { display:flex; flex-direction:column; gap:9px; padding:20px; background:white; border:1px solid #eeedf3; border-radius:13px; }
+.student-stats article span { color:#89869b; font-size:11px; }
+.student-stats article h2 { margin:0; font-size:19px; }
+.student-section-title { margin:30px 0 18px; font-size:19px; }
+.student-modules { display:grid; grid-template-columns:repeat(2,1fr); gap:17px; }
+.student-module { padding:24px; background:white; border:1px solid #eeedf3; border-radius:14px; color:#29263d; transition:.2s; }
+.student-module:hover { transform:translateY(-3px); border-color:#d9ceff; box-shadow:0 10px 25px #3020500c; }
+.student-module svg { color:#7957d5; }
+.student-module h3 { margin:14px 0 7px; font-size:15px; }
+.student-module p { color:#89869b; font-size:11px; }
+.student-module span { display:block; margin-top:17px; color:#7957d5; font-size:11px; font-weight:700; }
+/* ACADEMIC HUB AND LIBRARY */
+.task-form { display:flex; flex-wrap:wrap; gap:12px; margin:28px 0; }
+.task-form input { flex:1; min-width:180px; padding:13px; border:1px solid #e8e5ef; border-radius:9px; font:inherit; font-size:12px; }
+.task-form button { display:flex; align-items:center; gap:7px; padding:12px 18px; border:0; border-radius:9px; background:#7957d5; color:white; font-weight:600; cursor:pointer; }
+.task-list { display:flex; flex-direction:column; gap:11px; margin-top:20px; }
+.task-item { display:flex; align-items:center; gap:15px; padding:16px; background:white; border:1px solid #eeedf3; border-radius:11px; }
+.task-item label { display:flex; align-items:center; gap:10px; flex:1; font-size:13px; }
+.task-item > span { color:#89869b; font-size:11px; }
+.task-item button { display:grid; place-items:center; padding:7px; border:0; background:#fff0f1; color:#c36d77; border-radius:7px; cursor:pointer; }
+.task-done { text-decoration:line-through; color:#aaa; }
+.upload-box { display:flex; flex-direction:column; align-items:center; gap:12px; padding:40px 20px; margin:25px 0; border:2px dashed #d9ceff; border-radius:14px; background:#f7f4ff; color:#7957d5; cursor:pointer; text-align:center; }
+.upload-box strong { font-size:14px; }
+.upload-box span { color:#89869b; font-size:11px; }
+.upload-box input { max-width:220px; font-size:11px; }
+/* ADMIN TABLE */
+.admin-table { overflow-x:auto; background:white; border:1px solid #eeedf3; border-radius:12px; }
+.admin-table table { width:100%; border-collapse:collapse; text-align:left; }
+.admin-table th,.admin-table td { padding:15px; border-bottom:1px solid #eeedf3; font-size:12px; }
+.admin-table th { color:#7957d5; background:#f7f4ff; }
+.admin-table td { color:#625d73; }
+/* RESPONSIVE */
+@media(max-width:800px) { .landing-grid { grid-template-columns:repeat(2,1fr); } .student-main { padding:30px 20px; } }
+@media(max-width:600px) { .landing-nav { padding:0 18px; } .landing-nav div { gap:14px; } .landing-hero { padding:75px 20px; } .landing-features { padding:45px 18px; } .landing-grid,.student-stats,.student-modules { grid-template-columns:1fr; } .auth-card { padding:27px 22px; } .student-header { padding:0 18px; } .student-main { padding:25px 15px; } .student-welcome { padding:24px 20px; } .task-item { flex-wrap:wrap; } }
+.landing-grid article { transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease; cursor:pointer; }
+.landing-grid article:hover { transform:translateY(-9px); box-shadow:0 14px 30px rgba(80,55,140,.12); border-color:#d9ceff; }
+.auth-logo { width:58px; height:58px; display:grid; place-items:center; background:#f0ebff; color:#7957d5; border-radius:16px; margin-bottom:8px; }
+.auth-card label { font-size:12px; font-weight:600; color:#514c63; margin-bottom:-9px; }
+.auth-input { display:flex; align-items:center; gap:10px; padding:0 13px; border:1px solid #e8e5ef; border-radius:9px; color:#9589b5; }
+.auth-input:focus-within { border-color:#7957d5; box-shadow:0 0 0 3px #7957d51a; }
+.auth-input input { border:0; box-shadow:none!important; padding:13px 0; }
+.auth-card button { display:flex; justify-content:center; align-items:center; gap:10px; }
+.auth-switch { text-align:center; margin-top:5px; }
+.auth-home { text-align:center; }
